@@ -1,4 +1,9 @@
 Job Title,Job Type,Job Qualifications,Job Experience,Job Location,Job Field,Date Posted,Deadline,Job Description,Application,Company URL,Company Name,Company Logo,Company Industry,Company Founded,Company Type,Company Website,Company Address,Company Details,Job URL,Estimated Deadline,Salary Range
+Embedded Software Engineer - Robotics Middleware,Full-time,Bachelor's Degree,,"Lausanne, Waadt, Schweiz",Defense and Space Manufacturing,2026-12-14,2027-03-21,"About Us Harmattan AI is a next-generation defense prime building autonomous and scalable defense systems. Following the close of a $200 M Series B, valuing the company at $1. 4 billion, we are expanding our teams and capabilities to deliver mission-critical systems to allied forces. Our work is guided by clear values: building technologies with real-world impact, pursuing excellence in everything we do, setting ambitious goals, and taking on the hardest technical challenges. We operate in a demanding environment where rigor, ownership, and execution are expected. About The Role The Embedded Software Platform module owns the software that runs on board, between the operating system and the autonomy algorithms. As Embedded Software Engineer - Robotics Middleware, you build the middleware that connects onboard applications, payloads and command and control. Responsibilities System Architecture: Define how the onboard software is split across processors and payloads, how its parts talk, on board and with external systems, and how it stays safe and predictable in operation. Software Platform: Build the runtime every application runs on, with its services, scheduling, parameters and telemetry, shared across all our products. Algorithm Integration: Bring complex algorithms and neural networks from prototype to robust, field ready software, together with the teams that develop them. Tools: Contribute to the in-house tools that speed up development across the company. Coding Standards: Set and uphold the coding standards and practices across the teams that write onboard code. Candidate Requirements Education: Degree in Computer Science, Robotics, Electrical Engineering, or a related field. Experience in Onboard Software: Extensive experience building software for robots or autonomous systems deployed in the field. Programming Proficiency: Strong proficiency in C++ and Python, experience with C or Rust is a plus. Architecture Expertise: Proven track record designing complex multi process systems on embedded Linux. Middleware & Frameworks: Experience with communication middleware and robotics or autopilot frameworks. Debugging Skills: Ability to find the root cause of issues across complex systems. Engineering Practice: Familiarity with build systems, version control, testing and code review. Problem-Solving: Ability to work autonomously and solve complex technical challenges. Communication & Influence: Excellent written and verbal communication, able to lead technical discussions and raise the software practice of the engineers around them. Commitment: 100% dedication to Harmattan AI's mission of providing a defensive edge to allied nations through ethical, high-impact technology. We look forward to hearing how you can help shape the future of autonomous defense systems at Harmattan AI.",https://www.harmattan.ai/careers,https://www.linkedin.com/company/harmattan-ai,Harmattan AI,https://media.licdn.com/dms/image/v2/D560BAQFGeVhc3zR7Sg/company-logo_200_200/company-logo_200_200/0/1739126256445/harmattan_ai_logo?e=2147483647&v=beta&t=NEZYMzUaALYMeOTNvpzhjIGhZ4xbKAa9XEKM9LCO7uM,Defense and Space Manufacturing,2024,Privately Held,https://www.harmattan.ai/,"Austin, Texas","Harmattan AI is redefining how forces are built and deployed, shaping a future where autonomous robots fight as one across the full spectrum of operations. Autonomy multiplies both mass and capability, unlocking a new scale of force.
+
+Coordinated saturation is the doctrine of modern warfare, and advantage shifts from the platform to the autonomous force.",https://ch.linkedin.com/jobs/view/embedded-software-engineer-robotics-middleware-at-harmattan-ai-4503464561,2027-03-21,"90.000,00 CHF
+ -
+ 120.000,00 CHF"
 Leitende Ärztin / Leitender Arzt Psychiatrie und Psychotherapie (m/w/d),Full-time,,,"Thun, Bern, Schweiz",Marketing & Communications,2026-11-25,2027-03-21,"Dein neuer Arbeitgeber ist im Gesundheitsbereich tätig. Wir vermitteln gezielt Fachkräfte in diesem Tätigkeitsfeld und öffnen dir die passenden Türen. Wenn du mehr über das Unternehmen und die Stelle erfahren möchtest, dann bewirb dich jetzt auf die Stelle. Rolle Verantwortungsvolle Führungsposition mit grossem Gestaltungsspielraum. Möglichkeit zur fachlichen und konzeptionellen Weiterentwicklung einer spezialisierten Abteilung. Perspektive zur Übernahme einer stellvertretenden chefärztlichen Funktion bei entsprechender Eignung. Vielfältige Fort- und Weiterbildungsmöglichkeiten. Attraktive Anstellungsbedingungen in einer modernen und wertschätzenden Unternehmenskultur. Verantwortung Sie übernehmen gemeinsam mit der Leitung Pflege und einer Fachpsychologin die medizinisch-therapeutische und organisatorische Leitung einer spezialisierten Depressionsstation mit rund 25 Therapieplätzen. Sie behandeln Patientinnen und Patienten mit Depressionserkrankungen im stationären Setting mit evidenzbasierten Therapieansätzen. Sie supervidieren und fördern Assistenzärztinnen und Assistenzärzte sowie Studierende. Sie entwickeln psychotherapeutische und pharmakologische Behandlungskonzepte aktiv weiter. Sie wirken an klinikweiten Projekten sowie an Qualitäts- und Weiterbildungsaufgaben mit. Qualifikationen Facharzttitel Psychiatrie und Psychotherapie mit anerkannter Qualifikation. Fundierte Kenntnisse in Psychotherapie und Pharmakotherapie. Sehr gute Deutschkenntnisse in Wort und Schrift (mindestens Niveau C 1). Führungserfahrung oder Motivation, eine leitende Funktion aktiv weiterzuentwickeln. Hohe Sozialkompetenz, Engagement und Freude an interprofessioneller Zusammenarbeit. ROCKEN Jobshttps://rocken. jobs Profil Erstellenhttps://rocken. jobs/application/profil-erstellen/new.",https://rocken.jobsProfil,https://ch.linkedin.com/company/rockenjobs,Rocken®,https://media.licdn.com/dms/image/v2/D4E0BAQGgjK_sw5ZMzw/company-logo_200_200/company-logo_200_200/0/1712041036099/rockenjobs_logo?e=2147483647&v=beta&t=TEKfqekRYPjyw-ONAwqiQlUnL5O9KRRZo103o5oGxsg,,,,http://rocken.jobs,,"Rocken – die digitale Recruiting-Plattform als Begleiter für Deine gesamte Karriere.
 
 Rocken verbindet Technologie und menschliche Expertise, um Deinen Karriereweg einfacher und direkter zu gestalten. Mit Rocken musst Du nicht suchen, sondern findest – und zwar genau das, was wirklich zu Dir passt.
@@ -5733,82 +5738,3 @@ CFO - Biotech | Europe,Full-time,,6 - 10 Years,"Zug, Schweiz",Finance & Accounti
 We support high‑growth companies across Europe, the U.S. and beyond with the operators, builders, and technical leaders needed to scale complex products and mission‑critical teams.",https://ch.linkedin.com/jobs/view/cfo-biotech-europe-at-talentcloud-group-recruitment-4500830778,2027-03-11,"10.000,00 CHF
  -
  12.500,00 CHF"
-Préposé à l'office (Plongeur Stewarding) CDD (H/F/X) - Printemps 2027,Full-time,"Expérience préalable en stewarding un atout
-Expérience en hôtellerie un atout
-Bonne connaissance de la langue française
-Appliquer les politiques d’hygiène et de sécurité (HACCP)
-Particulièrement responsable et fiable
-Capacité de travailler seul et en équipe
-Capacité à travailler efficacement sous pression dans un environnement au rythme soutenu
-Flexibilité et disponibilité dans les horaires
-Bonne présentation, soigné et consciencieux
-En l’absence de son supérieur immédiat, il doit pouvoir être autonome
-Les implications physiques du poste incluent, sans s’y limiter :
-Constant : se tenir debout et marcher tout au long de la période de travail
-Constant : soulever et porter des charges
-Constant : s’agenouiller, pousser, tirer, soulever
-Fréquent : monter ou descendre des escaliers et des rampes",Not Applicable,"Montreux, VD, Switzerland",Other,2026-12-10,,"Relevant du Manager Stewarding, les responsabilités et les fonctions essentielles du poste comprennent, sans s’y limiter :
-Proposer en permanence un service professionnel, avenant et attachant
-Nettoyer et entretenir la vaisselle, la verrerie, les couverts, les espaces de travail
-Nettoyer en fin de service de l’espace de travail stewarding : balayer le sol, passer la serpillère, apporter le linge sale, vider les poubelles, les bacs de verres cassés et les sceaux pour le Bio Master
-Nettoyer la cour extérieure et le local poubelle, sortir les containers à carton
-Nettoyer les parties communes. (Couloir, escaliers et ascenseurs)
-Nettoyer et entretenir les machines de lavage
-Entretenir et utiliser correctement le Bio Master
-Identifier correctement les produits chimiques en vérifiant les étiquettes et les pictogrammes de danger
-Respecter toutes les politiques d’hygiène et de sécurité (HACCP) lors de la manipulation de nourriture et de boissons
-S’engager sur la qualité de son service, sa discrétion et sur sa parfaite honnêteté
-Avoir une attitude professionnelle, être souriant/e et garder en tout temps le calme
-Se montrer flexible et coopératif en toutes circonstances
-Respecter les normes ergonomiques de travail en règle de santé & sécurité, les prescriptions d’hygiène et sanitaires
-Respecter les politiques, les procédures et les normes de service du département et de la compagnie
-Toutes autres tâches, telles qu’assignées
-
-Expérience préalable en stewarding un atout
-Expérience en hôtellerie un atout
-Bonne connaissance de la langue française
-Appliquer les politiques d’hygiène et de sécurité (HACCP)
-Particulièrement responsable et fiable
-Capacité de travailler seul et en équipe
-Capacité à travailler efficacement sous pression dans un environnement au rythme soutenu
-Flexibilité et disponibilité dans les horaires
-Bonne présentation, soigné et consciencieux
-En l’absence de son supérieur immédiat, il doit pouvoir être autonome
-Les implications physiques du poste incluent, sans s’y limiter :
-Constant : se tenir debout et marcher tout au long de la période de travail
-Constant : soulever et porter des charges
-Constant : s’agenouiller, pousser, tirer, soulever
-Fréquent : monter ou descendre des escaliers et des rampes
-
-EXIGENCES DE VISA
-Afin de pouvoir travailler en Suisse, le candidat est en possession d’un permis de travail suisse ou fait partie d’un pays européen de l’UE – 17 ou UE -8.
-Veuillez prendre en compte que seules les candidatures envoyées à travers notre site de recrutement
-https://careers.accor.com/fr/fr
-seront prisent en considération.
-AVANTAGES
-Possibilité de logement selon disponibilité
-1 repas par jours travaillé (avantage en nature)
-Réductions dans diverses entreprises de la région
-Tarifs préférentiels dans le Groupe Accor, dans nos points de vente et au portfolio Swiss Deluxe Hotels
-Rejoignez-nous et découvrez tous nos autres avantages …
-Informations complémentaires
-Nos valeurs
-Respect :
-Nous valorisons les besoins, les idées et l'individualité des autres. Nous traitons tout le monde avec équité et dignité.
-Appartenance :
-Nous célébrons nos différences. Nous nous soutenons mutuellement et nous sommes toujours solidaires.
-Intégrité :
-Nous établissons la confiance par le respect mutuel et l'authenticité.
-Responsabilisation :
-Nous avons le pouvoir de prendre des initiatives et d'anticiper les moments qui créent des expériences inoubliables. 
-Excellence :
-Nous établissons des liens authentiques et nous chérissons chaque occasion de faire en sorte que les gens qui nous entourent se sentent spéciaux.
-Diversité et inclusion
-Fairmont s'engage à créer un environnement inclusif où les talents diversifiés s'épanouissent. Nous accueillons des candidats de tous horizons pour rejoindre notre équipe.
-Avantages pour les employés :
-Rejoignez notre équipe et profitez d'une gamme d'avantages exclusifs pour vos collègues, notamment des surclassements gratuits, des séjours prolongés,
-des séjours à prix réduit dans les établissements Fairmont et Raffles
-, des réductions spéciales sur les repas et le bien-être, ainsi que des luxes supplémentaires pour améliorer votre expérience. Nous croyons qu'il est important de prendre soin de notre équipe, en veillant à ce que votre travail acharné soit récompensé par des avantages exceptionnels.",https://jobs.smartrecruiters.com/AccorHotel/744000166490147-prepose-a-l-office-plongeur-stewarding-cdd-h-f-x-printemps-2027?oga=true,,AccorHotel,,Hospitality,,,,,"Hôtels et centres de villégiature Fairmont
-Rejoignez une équipe dynamique et faites partie d'un réseau de 90 propriétés spectaculaires, et 34 autres en préparation, dans 30 pays à travers le monde, s'étendant des plages d'Hawaï aux parcs nationaux préservés du Canada, en passant par le cœur de Londres et les déserts des Émirats arabes unis.
-Fairmont Le Montreux Palace :
-Situé sur les rives du Lac Léman et face à la vue magnifique des Alpes, l'hôtel Fairmont Le Montreux Palace est un établissement hôtelier de distinction, membre du groupe Accor, de la marque Fairmont et affilié à Swiss Deluxe Hotels. Possédant une renommée mondiale incomparable caractérisée par 236 chambres et suites luxueuses et une expérience gastronomique des plus raffinées, l'hôtel Fairmont Le Montreux Palace est réellement un lieu enchanteur. Ses six restaurants et bars offrent un vaste choix de délices qui sauront satisfaire les plus exigeants des palais. Le Montreux Jazz Café est le détour incontournable pour vibrer au rythme du Festival 365 jours par année dans l’écrin féerique du Fairmont le Montreux Palace, et le Funky Claude’s Bar est le lieu incontestable où atterrir jusque tard dans la nuit pour déguster un line-up incroyable de cocktails traditionnels et exclusifs au rythme de la meilleure scène Live en ville. Fairmont Le Montreux Palace se spécialise également dans l'accueil de congrès, réunions et séminaires. Le Fairmont Spa est un espace bien-être de 2000 m² dédié à la forme, la relaxation et la beauté.",https://jobs.smartrecruiters.com/AccorHotel/744000166490147-prepose-a-l-office-plongeur-stewarding-cdd-h-f-x-printemps-2027,,
