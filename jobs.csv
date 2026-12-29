@@ -4,3 +4,26 @@ Corporate Sales Rates & FX,Full-time,Bachelor's Degree,,"Zürich, Zürich, Schwe
 En tant que banque universelle, la BCV recense près d’une centaine de métiers bancaires. Elle regroupe aussi bien des métiers connus du grand public (conseil aux particuliers et aux entreprises) que des domaines plus pointus (Asset Management, Trade Finance) ou des métiers de support nécessitant des compétences de gestion de projets et d’informatique. 
 
 La prise de décision s'y fait localement sous la responsabilité d’une équipe dirigeante dynamique, proche du terrain et de ses collaborateurs. Son ambition forte et affirmée, sa culture orientée vers la performance, valorisent la recherche de l’excellence et le dépassement de soi, tout en favorisant la collaboration et l’esprit d’équipe. La contribution de chacun est reconnue et récompensée à sa juste valeur.",https://ch.linkedin.com/jobs/view/corporate-sales-rates-fx-at-bcv-banque-cantonale-vaudoise-4489883052,2027-03-29,
+AI-First Data Engineer,Full-time,,3 - 5 Years,"Lugano, Tessin, Schweiz",Information Technology,2026-11-26,2027-03-29,"AI is only as good as the data under it. You build both. Lugano, Switzerland or remote within the EUAbout PHILIPP PLEINPHILIPP PLEIN is a Swiss luxury fashion group with several brands, stores and online shops around the world. We are AI-first: we rethink how the work is done, then build it with AI. The data you prepare lands directly with our merchandise, allocation, finance and operations teams, and with the AI agents that work for them. What you will do.
+• Build our data foundation end to end: sources, ETL pipelines, data warehouse, AI layer.
+• Connect product, PLM, sales, stock and finance data in one trusted place (source systems read only).
+• Run ETL pipelines with Airflow (or similar): gather data from all systems, clean it, check it, improve it.
+• Make company data and documents ready for AI: semantic layer, embeddings, vector search, RAG.
+• Give AI agents safe access to data through MCP and tool calling, with access rights and full logs.
+• Prove that AI answers are right: test sets, checks against the source, quality tracking.
+• Track every pipeline and AI call: errors, data age, speed and cost, so you can fix fast and keep improving. What you bring
+• Experience: 3 to 5 years in data engineering with pipelines in production, at least one AI system fed by your data and used by real people, fluent English.
+• Pipelines: Python, Airflow, APIs, full and incremental loads, automated tests.
+• Data warehouse: strong SQL, Postgre SQL, data modelling, query tuning; dbt, Snowflake or Databricks.
+• AI data layer: RAG, embeddings, vector search (pgvector), document processing, semantic layer.
+• LLMs and agents: Claude or Open AI APIs, structured output, tool calling, MCP, prompts with cost limits.
+• Quality and tracing: data checks, reconciliation with source systems, test sets for LLM answers, run tracing (Langfuse or similar).
+• Governance: access rights, GDPR and Swiss data law, audit trail.
+• AI coding and delivery: Claude Code, Cursor or Copilot every day; you review, test and fix what the tool writes. Docker, Azure or another cloud, CI/CD with Git Hub Actions.
+• Working skills: turning business questions into clear data models and numbers everyone agrees on. Who you are
+• You start from the business question, not the tool.
+• You fix the data first, then add the AI.
+• You check every number and every AI answer before you trust it.
+• You explain your work in simple words, so anyone in the company can follow. How to apply Apply here on Linked In with your CV and answer one question.👉Show us one AI system you fed with company data. How did you prove its answers were right?Data Engineering AIEngineering RAG LLM Hiring Lugano Remote Jobs",http://www.plein.com/careers,https://ch.linkedin.com/company/philippp-plein-international-ag,PHILIPP PLEIN,https://media.licdn.com/dms/image/v2/C4E0BAQGBGuFXUWglmg/company-logo_200_200/company-logo_200_200/0/1630644818518?e=2147483647&v=beta&t=eY8N882u9pmpGpJSTSPnifbUThlOeIQirdZgVPRDBH0,,,,http://www.plein.com,,"PHILIPP PLEIN. A reality. A way of being. A strong identity. Luxury beyond all convention for a brand, created in Munich in 1998 and guided by the entrepreneurial spirit of founder/designer Philipp Plein, which is in continual growth due to a capacity to astonish, surprise and command attention. With a global dimension and an international level of success. Today the headquarters are in Lugano and the Swiss Maison counts more than 200 employees worldwide; three showrooms, in Milan, New York and Hong Kong respectively and a significant presence in the principal world markets. PHILIPP PLEIN, with men’s, women’s and children’s clothing collections, jewelry , accessories and the Home collection, meets the demands of a sophisticated and ultra-contemporary consumer. From New York to Tokyo. From Paris to Dubai. From Moscow to Berlin.",https://ch.linkedin.com/jobs/view/ai-first-data-engineer-at-philipp-plein-4506678839,2027-03-29,"60.000,00 $
+ -
+ 90.000,00 $"
